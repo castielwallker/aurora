@@ -2,6 +2,7 @@
   "version": "1.0.0",
   "min_version": "1.0.0",
   "active": true,
+  "calculator": "99",
   "mandatory": false,
   "message": "Free Project",
   "delete_on_exit": false,
